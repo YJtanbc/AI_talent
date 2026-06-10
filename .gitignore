@@ -6,6 +6,13 @@ individual_user_education_singapore_filtered_output/*
 individual_user_skills_hongkong_filtered_output/*
 individual_user_skills_singapore_filtered_output/*
 flowparquet_output_5k_filtered/*
+!individual_positions_5k_hongkong/.gitkeep
+!individual_positions_5k_singapore/.gitkeep
+!individual_user_education_hongkong_filtered_output/.gitkeep
+!individual_user_education_singapore_filtered_output/.gitkeep
+!individual_user_skills_hongkong_filtered_output/.gitkeep
+!individual_user_skills_singapore_filtered_output/.gitkeep
+!flowparquet_output_5k_filtered/.gitkeep
 data/*
 venv/*
 .anydesk/*
